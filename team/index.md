@@ -13,14 +13,23 @@ Our alumni have gone on to PhD and MSc programs at the University of Kentucky, t
 
 Interested in joining? See [Join Us]({{ "/contact/" | relative_url }}).
 
+
 {% include section.html %}
 
-## Current members
+## Principal Investigator
 
 {% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
+
+{% include section.html background="images/background.jpg" dark=true %}
+
+## Current Members
+
+{% include section.html %}
+
 {% include list.html data="members" component="portrait" filter="role != 'principal-investigator'" %}
 
 {% include section.html background="images/background.jpg" dark=true %}
+
 
 # Collaborators
 
