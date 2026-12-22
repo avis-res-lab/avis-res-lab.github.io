@@ -32,10 +32,10 @@
   - MD Sameer Iqbal Chowdhury
   - Shifat E Arman
   - Md Mehedi Hasan
-  publisher: arXiv
+  publisher: ICLR 2027
   date: '2026-09-27'
   link: https://arxiv.org/abs/2609.33259
-  type: preprint
+  type: paper
   description: "**GTRL (Grounded Transitive RL)** \u2014 an offline goal-conditioned\
     \ value-learning algorithm that grounds divide-and-conquer updates with a one-step\
     \ temporal-difference target, so every state\u2013goal pair receives an update.\
