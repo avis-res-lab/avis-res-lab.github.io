@@ -3,7 +3,7 @@ name: Shamaeta Paul Gupta
 image: images/shamaeta-paul-gupta.png
 role: alum
 description: Alumni
-affiliation: University of Dhaka
+affiliation: University of Michigan
 links:
   linkedin: shamaeta-paulgupta
   github: ShamaetaShreya
